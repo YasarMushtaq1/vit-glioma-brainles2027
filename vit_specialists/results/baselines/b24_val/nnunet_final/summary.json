@@ -1,0 +1,15 @@
+{
+  "ET_Dice": 0.9049538641252762,
+  "ET_HD95": 4.518344656330856,
+  "TC_Dice": 0.9377022352541474,
+  "TC_HD95": 3.313874462350684,
+  "WT_Dice": 0.9386176178122047,
+  "WT_HD95": 5.321831904205621,
+  "Mean_Dice": 0.9270912390638761,
+  "Mean_HD95": 4.3846836742957205,
+  "row": "nnunet_final",
+  "pred": "$HOME/vit_specialists/baselines/nnunet/val_predictions/nnunet_final",
+  "labels": "nnunet",
+  "scans": 204,
+  "dice_only": false
+}

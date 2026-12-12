@@ -1,0 +1,17 @@
+{
+ "created_utc": "2026-12-06T09:24:09Z",
+ "files": {
+  "b25/b1_fold_infer.py": "e38c2df757a847c0b7039bd4ca224a84581355a151713d5c84375121004577d7",
+  "b25/b1_fold_stream.py": "7588e9414f05a0b7c6907553699bba80c8f7a4eb0e1fbc500465fcf2f45d49a6",
+  "slurm/b1_folds_val.sbatch": "f77b83d9ddccea0a1b1f076f2178d3131093405c7a71fef79fc1e375cbd70e5a",
+  "b25/b1_features.py": "2d4edd401737b58081d9b8763d2dd8bb843cac11dff446465198c21c09aef8f4",
+  "b25/b1_verifier.py": "bfa0b627dfb191e028f341a173b8534c8242d329b83cd775b7d4f0cc75d41b06",
+  "b25/b1_rows.py": "023fcba43fb58cc80616818fcc2f5e4c601bfc871324a757ad7d13927928e307",
+  "b25/b1_score.py": "283cde0f83f82400c56f19a7db7ef48ccedde00dc7f05b0de7bbbc6a6b1b3ec1",
+  "slurm/b1_verifier_val.sbatch": "b3eac4d0a022ef1fd00f01483546a8b39fe4b1118a8c41ff4abe4d0060efc68c",
+  "b25/b25_analyze.py": "3ab1dcc37ca4585aab1276313ab2ad604f85e585a99e83c7fccf16bef9fc67b1",
+  "results/b25_b1/addendum_03_patient_grouped_cv.md": "ce98384d45b8ca3dad7dc4be97025985f8c97d35fcea7fe524e133c9db1b25c9"
+ },
+ "written_before_any_verifier_result": true,
+ "note": "validation pipeline code as first run; the \u00a78 freeze is a later addendum"
+}

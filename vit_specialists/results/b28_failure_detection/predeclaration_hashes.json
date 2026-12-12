@@ -1,0 +1,9 @@
+{
+  "written_utc": "2026-12-06T15:14:27Z",
+  "note": "Hashed before any B28 code was run on real data and before any B28 score was computed (only a synthetic unit test of the metric functions was run).",
+  "sha256": {
+    "results/b28_failure_detection/predeclaration.md": "37c685a8606f127a060d7556ed33975edf07d1ebf2c5174692b9ce3d478340c4",
+    "b28/b28_failure_detection.py": "0e2b6cb801cb18ced803d725469fbb92760013307d05a8db9bcd534c12808bd9",
+    "slurm/b28_failure_detection.sbatch": "63ff6acdc8d54ca15be09ce48cd3ff39b3618703fab2385c56838c0c8f3239b1"
+  }
+}

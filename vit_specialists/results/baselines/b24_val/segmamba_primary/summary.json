@@ -1,0 +1,15 @@
+{
+  "ET_Dice": 0.889805259618964,
+  "ET_HD95": 6.852387410959406,
+  "TC_Dice": 0.9303325343364992,
+  "TC_HD95": 3.8572044781784514,
+  "WT_Dice": 0.9340192110592127,
+  "WT_HD95": 5.6853731607689575,
+  "Mean_Dice": 0.918052335004892,
+  "Mean_HD95": 5.464988349968938,
+  "row": "segmamba_primary",
+  "pred": "$HOME/vit_specialists/baselines/segmamba/val_predictions/segmamba_primary",
+  "labels": "brats",
+  "scans": 204,
+  "dice_only": false
+}

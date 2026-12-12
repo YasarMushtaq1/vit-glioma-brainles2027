@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-03T13:47:54Z",
+  "files": {
+    "results/baselines/b24_addendum_07_stage2_nnunet.md": "2ce90c408c3d170836653c757c4ef342f0bb46a01ac7f637af5a3d49d7e537c8",
+    "baselines/nnunet/b24_nnunet_predict.py": "f66949a07458da52b302241bd8bedb89bd5e58ff0cf75950eb0c8fa272a7a17a",
+    "baselines/b24_score_val.py": "6d4712f06734784bf1805953bb3f06217eb29bacbac68b1541d1fb6d50f138c2",
+    "baselines/b24_select.py": "72c9e9a3a311fe8c6215a476ccc90b5312739730a07e0450b86c5b74c2fda2e7",
+    "slurm/b24_stage2_nnunet.sbatch": "50b681662db338e280119bb6f04e6cab1c07c9dd0cadc54e5d14f7799bb8146b",
+    "baselines/b24_metrics.py": "6e8db450bdae79b0bc79924ba13e5b1f224acc7d9a1e39486b24a33f4f2df696",
+    "baselines/b24_lesionwise.py": "87580a2ba6445155d5d57a7d94c24ebce80eb71f566efa89308ab423732dc8da",
+    "baselines/b24_quota_guard.sh": "46b8e509693abc2158f6edc91ab8ad1d18d63fc63e4725d2d33ed4f6bd32255e",
+    "results/baselines/b24_checkpoint_check.txt": "8345f04bb121f8989ac49978b13b055906e674b2e6a335f1cb94a8396675cfe9"
+  },
+  "metrics_unchanged_vs_predeclaration": true,
+  "lesionwise_unchanged_vs_predeclaration": true,
+  "predeclaration_sha256_unchanged": "f2e29d1897f1e909fa091e8ef3d438c14a590dfd7bb2abe95e8997e2c4e81881"
+}

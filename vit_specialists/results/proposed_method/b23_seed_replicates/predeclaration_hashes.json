@@ -1,0 +1,13 @@
+{
+  "declared_utc": "2026-12-02T08:18:31.464933+00:00",
+  "sha256": {
+    "experiments/train_b21_vit_base.py": "38e97d88eb4c34b813dc15f786762c50bda6ca367bcf45ef005584430bc3ef1c",
+    "experiments/train_b21_vit_specialist.py": "aa8580bc63f2294732bde1375bd0d591a8734bc8f5c80486f8106692ada8e6e2",
+    "src/proposed/vit_seg_training.py": "77087cb05774ab05e6ef01e4fd141a664fef67bddde2b59a15659aa265102904",
+    "src/proposed/b21_vit3d.py": "5fa3ae78d9e7c26e3fbe4c23b9fd82b288673a5113caf9af6e4be303751afb2e",
+    "slurm/b21_base.sbatch": "cbcbd402b684e594cf7ff3f02a2b05767fd164c6325e5f08cc0c6850024dea02",
+    "slurm/b21_spec.sbatch": "529c4d12506f0d6c5395b9880cb28a00956c87f4f481e319d9e4c439352566a5",
+    "results/proposed_method/b23_seed_replicates/predeclaration.md": "7a29d307ca3565d61e568e28996fa6ea2e5fc71c0b7fa2b34529b854f6e8c72f"
+  },
+  "note": "Declared in the owner message before submission. This file was written shortly after job 59599 (seed-4 base) started at 2026-12-02T13:17:49 local time, because the first copy of predeclaration.md failed to transfer; no epoch had finished and no B23 score existed. Jobs 59600-59606 had not started."
+}

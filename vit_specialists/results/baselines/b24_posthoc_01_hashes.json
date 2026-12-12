@@ -1,0 +1,12 @@
+{
+ "created_utc": "2026-12-05T18:05:20Z",
+ "status": "post-hoc diagnostic, not pre-declared",
+ "files": {
+  "results/baselines/b24_posthoc_01_segmamba_region_rule.md": "696cd4c696439904f8de6587453d9fa804e9b007ee8752dc314ddf4fb923aed9",
+  "baselines/b24_posthoc_segmamba_regions.py": "2e2fdf8c91bbe862c8ed45b031b2173ba31c3c933c4e80a2486afeade6fc9055",
+  "baselines/b24_posthoc_segmamba_compare.py": "7c0bd99c85cc0fd821773ff2fa4eef82bde97065bbd0690d16454a2a984cd914",
+  "slurm/b24_posthoc_segmamba_regions.sbatch": "a4a78527821fbfc1fbacfa143c19143c292440b2e931a1d8b90444fc27a8684d",
+  "baselines/b24_fusion_val_segmamba.py": "1fb596539f5f02ffbbb8c0a6501e3c875065502ca65476d48e905659ed935aa4"
+ },
+ "written_before_the_run": true
+}

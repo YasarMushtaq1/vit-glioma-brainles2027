@@ -1,0 +1,25 @@
+{
+ "created_utc": "2026-12-05T17:43:02Z",
+ "files": {
+  "results/baselines/b24_addendum_11_fusion_segmamba_tie_check.md": "4e2339c52a73b4acb52d0deae2a1e62907ac54266b9f467a81b165ebcfdfe4fb",
+  "baselines/b24_fusion_val_segmamba.py": "1fb596539f5f02ffbbb8c0a6501e3c875065502ca65476d48e905659ed935aa4",
+  "slurm/b24_fusion_segmamba.sbatch": "0ed7c354d4caeac7484360b69d2c1a4402aa785f652dace3606a2862993fc250",
+  "baselines/b24_fusion_val.py": "c65001d3e84b81818552114939eed6777f1a5184b1994c80757c1af050b446db",
+  "baselines/b24_fusion_summary.py": "f908e7cc87ea0385831054c94b1bb0bbd1c120e7e158209ce4636ddd261519ef",
+  "baselines/b24_lesionwise.py": "87580a2ba6445155d5d57a7d94c24ebce80eb71f566efa89308ab423732dc8da",
+  "baselines/b24_metrics.py": "6e8db450bdae79b0bc79924ba13e5b1f224acc7d9a1e39486b24a33f4f2df696",
+  "baselines/b24_quota_guard.sh": "46b8e509693abc2158f6edc91ab8ad1d18d63fc63e4725d2d33ed4f6bd32255e"
+ },
+ "replaced": {
+  "baselines/b24_fusion_val_segmamba.py": "d5b94765b8541423c20ba4d3a4388b9b717f2f48c039d5457c4f4de82eed43c2"
+ },
+ "unchanged_vs_addendum_09": [
+  "baselines/b24_fusion_val.py",
+  "baselines/b24_fusion_summary.py",
+  "baselines/b24_lesionwise.py",
+  "baselines/b24_metrics.py",
+  "baselines/b24_quota_guard.sh"
+ ],
+ "changed_after_failure_of_job": 60635,
+ "written_before_the_rerun": true
+}

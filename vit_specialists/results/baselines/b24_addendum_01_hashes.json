@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-02T20:13:55.575185Z",
+  "note": "Addendum 1: nnU-Net full-training job file, written after the pre-declaration was hashed; the owner approved starting nnU-Net training before STOP 1 (SegMamba waits for STOP 1). Pre-declaration unchanged.",
+  "predeclaration_sha256_unchanged": "f2e29d1897f1e909fa091e8ef3d438c14a590dfd7bb2abe95e8997e2c4e81881",
+  "files_sha256": {
+    "slurm/b24_nnunet_train.sbatch": "efdc563581bc049df2be6f787d614aec1c36104590b7ca1120552aa55ee30e81",
+    "baselines/nnunet/b24_nnunet_train.py": "fa64973eb9723159b6e587ab68de8be80f05ce694101c82a649198bc274b97d5"
+  }
+}

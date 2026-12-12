@@ -1,0 +1,13 @@
+{
+ "created_utc": "2026-12-12T09:09:24Z",
+ "files": {
+  "results/b26_official_validation/addendum_04_paper_table.md": "1a5c9587cff2cffc86a383b9d56bec4b660cde15b386714faa05fc7d05c71fb8",
+  "paper/sections/results.tex": "8392e4d8d63a416f4110d100e75453ceb884747686f92a6da01eebefed419608",
+  "paper/scripts/make_numbers.py": "7f5eca15f5bc10e73fff2c332162cca8da0ea568f334c97bf1118c87cd0adf55",
+  "paper/scripts/check_offval_only.py": "9acbb20be4f36c6cb9c118b138b7442702d0740f30004e53433e2c5c90258d30",
+  "release/build_release.py": "06b450c2a087449736f499636228cd5fc0ac7cecff20dcc645b3d6f5a01181e9",
+  "release/clean_folder_check.py": "27edf7ca7668049bf0fd3410e84979abf30d32832760aefece470d8e0ebc76f9",
+  "results/b26_official_validation/scores/01_nnunet_primary/submission.json": "6898f93da355341cfbf408dde87a5a2a567c7c1827107f044dbf4813d75022d5"
+ },
+ "note": "build_release.py re-hashed after excluding B30 files from the BrainLes release (before any table update)"
+}

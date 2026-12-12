@@ -1,0 +1,77 @@
+# Pre-declarations, addenda and hash files
+
+All files stay at their original paths, so the hashes recorded in them can be checked. Date = first date written in the file. SHA-256 = the original file (see `SANITIZATION.md` for the few whose released copy differs). B21 and B22 had no separate pre-declaration: their fixed choices are in the run reports and configs listed here.
+
+| File | Date | SHA-256 (original) |
+|---|---|---|
+| `vit_specialists/results/b25_b1/addendum_01_datasets.md` | 2026-12-04 | `54568d640480fc279cd4b87b62225da9a2e6df865ed6a2d1d03f8f238598f93c` |
+| `vit_specialists/results/b25_b1/addendum_02_streamed_probabilities.md` | 2026-12-04 | `bd3740c1d0b1094c2b37f793f60a49b5ec2492903b3dcdfc14bf82acc8e10be9` |
+| `vit_specialists/results/b25_b1/addendum_03_hashes.json` | 2026-12-06 | `5f039eccc4b6f05a294e2211da2f3ddce5d730d03fa8b127aa90968d22e9680b` |
+| `vit_specialists/results/b25_b1/addendum_03_patient_grouped_cv.md` | 2026-12-06 | `ce98384d45b8ca3dad7dc4be97025985f8c97d35fcea7fe524e133c9db1b25c9` |
+| `vit_specialists/results/b25_b1/addendum_04_hashes.json` | 2026-12-06 | `e19e263c1eb22012051b08fec09fc344ec72b07383f3a20915afee3bbbe7b77c` |
+| `vit_specialists/results/b25_b1/addendum_04_negative_result_and_r8_r9.md` | 2026-12-06 | `de17cac9c1c069522c13187a488d4c1db114ae7cd9d46376e3df1fcb72512ab3` |
+| `vit_specialists/results/b25_b1/addendum_05_freeze.md` | 2026-12-07 | `968f75c4319b2e39f7040de180864da22e1547e95127d9178eae71c54e041a39` |
+| `vit_specialists/results/b25_b1/addendum_05_hashes.sha256` | — | `feacf798b77f351ac0a34dbef94b48eebc65d7ad95866dc96ac96f3d849be1b4` |
+| `vit_specialists/results/b25_b1/addendum_06_check_tolerance.md` | 2026-12-09 | `9f3144b482d26913964adea73a3237478414c2299d341f1303ac315b1399c8ee` |
+| `vit_specialists/results/b25_b1/addendum_06_hashes.sha256` | — | `21c9b7cbbe792cf403ccb691503042ccdb4c7728371ffa7bc53cd025bc303d56` |
+| `vit_specialists/results/b25_b1/addendum_06_observed.md` | 2026-12-09 | `48aa63261326d9a2354896593d99fa00849e47ad851f65ef0e552beb255922cd` |
+| `vit_specialists/results/b25_b1/addendum_07_hashes.sha256` | — | `671527daa89f159bd5395faaefb7420296fabfab65ebb65d5f045919f8e7b85a` |
+| `vit_specialists/results/b25_b1/addendum_07_quota_stop_and_resume.md` | 2026-12-10 | `ddda325faecdad473c6dbde64ec40d5eb1d0db7dbb3746f87308042beb8ba208` |
+| `vit_specialists/results/b25_b1/addendum_07_segmamba_npy_manifest.json` | — | `c757f072b3d6879d93aa7b38636de6e6c4f7791d184346a2ed3f5727133511a2` |
+| `vit_specialists/results/b25_b1/b1_test_plan.md` | 2026-12-06 | `9ce4da1f914b4d0ffe598ee21d4b158c8ecd14c3dc6baf0b1ef01709e3463ce6` |
+| `vit_specialists/results/b25_b1/code_hashes_val_run1.json` | 2026-12-06 | `b60924d4ad432af72e0651deb648872a71d2907f3954f1355350d295ac1e539d` |
+| `vit_specialists/results/b25_b1/code_hashes_val_run2.sha256` | — | `09af554f7e2e50d83f1170d125abf0d61cf1f47d68a58b7c005696794112d03e` |
+| `vit_specialists/results/b25_b1/predeclaration.md` | 2026-12-04 | `40817374abfa24b78fa42877a4c06bbb7e558af762d874c5da7149b9091f8eae` |
+| `vit_specialists/results/b25_b1/predeclaration_hashes.json` | 2026-12-04 | `fb893b2dceb5f07e346bacae657c05388d265505551290bd7d67bf27bd64657d` |
+| `vit_specialists/results/b25_diagnosis/b25_hashes.json` | 2026-12-04 | `a104d5f36879074567141c150f773e8722a8576e4c9886b010415256ad568248` |
+| `vit_specialists/results/b26_official_validation/addendum_01_hashes.json` | 2026-12-04 | `59c944470bd31d5e1a4063cd0ddd9db3b5eb78dd841ced31f7e407752870fdc5` |
+| `vit_specialists/results/b26_official_validation/addendum_01_pipeline.md` | 2026-12-04 | `06597a86b0f2dabfe402f76a1a4f7851068d4050b3c8efd24c27cbd54a418028` |
+| `vit_specialists/results/b26_official_validation/addendum_02_hashes.json` | 2026-12-04 | `a9523fdbfd4d910768aa7ddb28c1cb4825faf196c45444e29b8d076d0aa8b6b1` |
+| `vit_specialists/results/b26_official_validation/addendum_02_zip_deletion.md` | 2026-12-04 | `4d34d9df30ae0ed43f84372f602af95dac00b08aae781242c20f68e239820225` |
+| `vit_specialists/results/b26_official_validation/addendum_02_zip_manifest.json` | 2026-12-04 | `4f033f4660c5cd77886d76acf518f0ebc7c10e85914a717b3f54092db7c9d8d4` |
+| `vit_specialists/results/b26_official_validation/addendum_03_hashes.json` | 2026-12-04 | `191b1fae0ffc575b531cb43d8fe5c3f0551cbb670c4b81b027d85ae4354c84f0` |
+| `vit_specialists/results/b26_official_validation/addendum_03_nesting.md` | 2026-12-04 | `82b8b74afeb3c86222b2cb8a223bebc1969bb5a3142ceb1602bf459e54d49e9f` |
+| `vit_specialists/results/b26_official_validation/addendum_04_hashes.json` | 2026-12-12 | `ad74e66c4aac021a8adb186ce5153343fa09f0af10d67faa68ae1433ff21f425` |
+| `vit_specialists/results/b26_official_validation/addendum_04_paper_table.md` | 2026-12-12 | `1a5c9587cff2cffc86a383b9d56bec4b660cde15b386714faa05fc7d05c71fb8` |
+| `vit_specialists/results/b26_official_validation/addendum_05_hashes.json` | 2026-12-12 | `ccf7194317aaa1bc66a49e4a0d6e950c7a87af87238c0a731e70cb7425de4ad8` |
+| `vit_specialists/results/b26_official_validation/addendum_05_slot15_withdrawn.md` | 2026-12-12 | `2b560cc9b63e3b54718c23d2fc7e024703af3616d47e542b6e2b9dcfaf302934` |
+| `vit_specialists/results/b26_official_validation/predeclaration.md` | 2026-12-04 | `1160048fad51fa9f5e7ebf34c766786739ebf3d3de9700a0bdc998b8410ff261` |
+| `vit_specialists/results/b26_official_validation/predeclaration_DRAFT.md` | 2026-12-04 | `d889ab93c6372411c5fd23504603cf532b47c6932dcd1d80bc0e95051ba8ece0` |
+| `vit_specialists/results/b26_official_validation/predeclaration_hashes.json` | 2026-12-04 | `bbe9163d63e4a494a544404a480c7e953d96edeb5e361198d5c12aa6ba7f8fd8` |
+| `vit_specialists/results/b28_failure_detection/code_hashes.sha256` | — | `4d4c7dc20ed2b30003b83d2616571e548a1d744a41dc482b853d0aef249036b3` |
+| `vit_specialists/results/b28_failure_detection/predeclaration.md` | 2026-12-06 | `37c685a8606f127a060d7556ed33975edf07d1ebf2c5174692b9ce3d478340c4` |
+| `vit_specialists/results/b28_failure_detection/predeclaration_hashes.json` | 2026-12-06 | `b6ef97bc97c543a576d186b202e92d49ca0707b0c4241f677454689c6251ec5c` |
+| `vit_specialists/results/baselines/b24_addendum_01_hashes.json` | 2026-12-02 | `5c07457127728b64190f6d3e5008c483b938e1ec41086bb897e218d9d126c9a5` |
+| `vit_specialists/results/baselines/b24_addendum_02_hashes.json` | 2026-12-03 | `d0b682c69bb3cde0f9523d022948153e2134064725f11d27c1501958d5c4cde7` |
+| `vit_specialists/results/baselines/b24_addendum_02_interruption.md` | 2026-12-03 | `83959fd98a624dc8a5c8d1db6e7465494696abf15b2ebd11f5ef3e00f7b546fc` |
+| `vit_specialists/results/baselines/b24_addendum_03_hashes.json` | 2026-12-03 | `d858c9730cadd29522afd08804246ec8cea23f467ee9f3e0e48d97f44ae5ab2f` |
+| `vit_specialists/results/baselines/b24_addendum_03_restart.md` | 2026-12-03 | `c04e10f4a01225be914bcedbc5fb48e1be6af80741483b94f8e36c152d2f3b5a` |
+| `vit_specialists/results/baselines/b24_addendum_04_hashes.json` | 2026-12-03 | `09ef16e3ca59c779000222c9d2543fbd03206c801c04b1a6e085aab779bd5e15` |
+| `vit_specialists/results/baselines/b24_addendum_04_quota.md` | 2026-12-03 | `6464e688817c76fbfcabf2633077e504b309a081256e14c5cd5fac1047bbb4cb` |
+| `vit_specialists/results/baselines/b24_addendum_05_hashes.json` | 2026-12-03 | `fde9430ec1bd5d8a7615d46a6f7b1d9ee4de1d8e3aaac39469f25bbe9bd0c1c4` |
+| `vit_specialists/results/baselines/b24_addendum_05_space_guard.md` | 2026-12-03 | `93b4c0040d7c31fef0c352f1e38fe3a1bcb87c0282a62611ea2c301229309bcd` |
+| `vit_specialists/results/baselines/b24_addendum_06_hashes.json` | 2026-12-03 | `c566a07187be006430631ee0e1201012b8b97909154e54e18fb072efadb3623a` |
+| `vit_specialists/results/baselines/b24_addendum_06_segmamba_training.md` | 2026-12-03 | `bc2a11193c90863d2a746c3564c2ab3fba986e5de0479ff2c0915ed22995bb84` |
+| `vit_specialists/results/baselines/b24_addendum_07_hashes.json` | 2026-12-03 | `41e2618b1873c4a73686166c820fb139d3f20983b60609849d00697c0104cd9a` |
+| `vit_specialists/results/baselines/b24_addendum_07_stage2_nnunet.md` | 2026-12-03 | `2ce90c408c3d170836653c757c4ef342f0bb46a01ac7f637af5a3d49d7e537c8` |
+| `vit_specialists/results/baselines/b24_addendum_08_fusion_nnunet.md` | 2026-12-03 | `644ae088d109b51de9329f35ece36f7a74c086537eb0735e8e7a0edb7e61a6ab` |
+| `vit_specialists/results/baselines/b24_addendum_08_hashes.json` | 2026-12-03 | `bc20e7cf9a4f007873862ab4dd229962c3a867d3e531b4675e0896b3e2b78780` |
+| `vit_specialists/results/baselines/b24_addendum_09_hashes.json` | 2026-12-04 | `e53166c135751b79cd583402d4395becaf290188e8202bf8a83b23035a779910` |
+| `vit_specialists/results/baselines/b24_addendum_09_stage2_segmamba_ours.md` | 2026-12-04 | `6587b6204a8b3c58d11a002863a5aef541da22d194c567e5637ac613e68089be` |
+| `vit_specialists/results/baselines/b24_addendum_10_segmamba_cleanup.md` | 2026-12-04 | `39c4893dcd8faf5a6ac0539ea82c3d6b86de9056f82e944de429af95b2af4c71` |
+| `vit_specialists/results/baselines/b24_addendum_11_fusion_segmamba_tie_check.md` | 2026-12-05 | `4e2339c52a73b4acb52d0deae2a1e62907ac54266b9f467a81b165ebcfdfe4fb` |
+| `vit_specialists/results/baselines/b24_addendum_11_hashes.json` | 2026-12-05 | `96e68766c2faeafedb95b42ac62a914eaed57d19cdb15425f71f2c26f0d7d0af` |
+| `vit_specialists/results/baselines/b24_posthoc_01_hashes.json` | 2026-12-05 | `9a7b34b9be3c1a3975c4f39484cdb2234454b0495edf1ceb7a56a3da37a30bb6` |
+| `vit_specialists/results/baselines/b24_posthoc_01_segmamba_region_rule.md` | 2026-12-05 | `696cd4c696439904f8de6587453d9fa804e9b007ee8752dc314ddf4fb923aed9` |
+| `vit_specialists/results/baselines/b24_predeclaration.md` | 2026-12-03 | `f2e29d1897f1e909fa091e8ef3d438c14a590dfd7bb2abe95e8997e2c4e81881` |
+| `vit_specialists/results/baselines/b24_predeclaration_hashes.json` | 2026-12-02 | `6d577a099dd5aa372cc74daf89a528cbf51edf58701f698f3de0493d2ecf8a6a` |
+| `vit_specialists/results/baselines/b24_test_plan.md` | 2026-12-06 | `0944c89dbb38be88f12278a5ae1829b352f4881b9705c31c48678c8f43e98bd2` |
+| `vit_specialists/results/baselines/b24_test_plan_hashes.sha256` | — | `389dc02c0c404e31ea863bc2ab86f30cc3e5a1d10bd92b7e4d2c9999089308c6` |
+| `vit_specialists/results/proposed_method/b21_base_selection/report.md` | — | `04bf0c9bcdb450acb28e2ed0b326a65e5883914aebdb38b5ed2ad89ef2bb2500` |
+| `vit_specialists/results/proposed_method/b22_test/run_001/config.json` | — | `75af461b5b2616ac837bc8cc65cb2ad0a31420e13ecbda7a919c9b2f5ae988ab` |
+| `vit_specialists/results/proposed_method/b22_test/run_001/report.md` | — | `f37ddf0881e8d1b1f7a25ce007bc051f44338f407b054755410fdb024cd25436` |
+| `vit_specialists/results/proposed_method/b22_vit_cnn_fusion/final_summary.md` | — | `cd1b167a69170ee66f301e2fb8ac21a402ae5fb44ce0c9abe85a4d16217a1074` |
+| `vit_specialists/results/proposed_method/b23_seed_replicates/predeclaration.md` | 2026-12-02 | `7a29d307ca3565d61e568e28996fa6ea2e5fc71c0b7fa2b34529b854f6e8c72f` |
+| `vit_specialists/results/proposed_method/b23_seed_replicates/predeclaration_hashes.json` | 2026-12-02 | `ef60127bb37b00d3bfc02668058d7605787548e9890b00a0cd7548d9406a1369` |
+| `vit_specialists/results/proposed_method/b23_seed_replicates/test/config.json` | — | `b5c6695b256e6d2546a2280bcff15711c7ad71f021ccda7eae71bec19baf6b9d` |
+| `vit_specialists/results/proposed_method/b23_seed_replicates/test/report.md` | — | `ea86ed901d324d6e5adb5d296e2385d031634f11e22aa5938a5864bf621535cf` |

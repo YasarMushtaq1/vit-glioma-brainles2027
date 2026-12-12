@@ -1,0 +1,32 @@
+{
+  "submission": "01_nnunet_primary",
+  "file": "B26_01_nnunet_primary.zip",
+  "sha256": "65184b9566b27a1149b4ef64522542f393e97c29579577bd69be6c297de5aa39",
+  "queue": "BraTS 2023: Segmentation - Adult Glioma (Task 1)",
+  "synapse_submission_id": "9785567",
+  "submitted_by": "user, manually",
+  "status_history": [
+    {
+      "status": "RECEIVED",
+      "seen_utc": "2026-12-06T11:48:20Z",
+      "source": "Submission Dashboard screenshot"
+    },
+    {
+      "status": "SCORED (leaderboard row present)",
+      "seen_utc": "2026-12-06T15:58:15Z",
+      "source": "dashboard row pasted by user"
+    }
+  ],
+  "scores": {
+    "cases_evaluated": 219,
+    "LesionWise_Dice_ET": 0.761,
+    "LesionWise_Dice_TC": 0.841,
+    "LesionWise_Dice_WT": 0.82,
+    "LesionWise_Hausdorff95_ET": 50.636,
+    "LesionWise_Hausdorff95_TC": 19.955,
+    "LesionWise_Hausdorff95_WT": 45.353,
+    "note": "copied exactly as displayed on the Synapse dashboard (3 decimals for Dice)"
+  },
+  "dashboard_date_as_displayed": "12/6/2026 4:42 PM (browser local time, probably UTC+5 = 11:42 UTC)",
+  "participant": "individual account (as shown on dashboard)"
+}

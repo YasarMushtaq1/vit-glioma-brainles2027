@@ -1,0 +1,75 @@
+{
+  "experiment": "B23 one-shot pre-declared test evaluation: seed replicates and cost tiers",
+  "authorised": "once, by the project owner, after the B23 validation report",
+  "predeclaration": "results/proposed_method/b23_seed_replicates/predeclaration.md",
+  "scored_here": [
+    "seed4 | (a) ViT base alone",
+    "seed4 | (b) B9* + ViT base",
+    "seed4 | (c) B22",
+    "seed5 | (a) ViT base alone",
+    "seed5 | (b) B9* + ViT base",
+    "seed5 | (c) B22",
+    "seed3 | (b) B9* + ViT base",
+    "B16 (reference, recomputed; must equal b22_test within 1e-4)"
+  ],
+  "taken_from_b22_test": {
+    "seed3 | (a) ViT base alone": "ViT base (no MAE)",
+    "seed3 | (c) B22": "B22"
+  },
+  "tiers": {
+    "(a) ViT base alone": "ViT base, 3-channel output",
+    "(b) B9* + ViT base": "1/2 B9* + 1/2 ViT base on ET, TC, WT",
+    "(c) B22": "ET 1/3 B9* + 1/3 B14 + 1/3 ViT-ET; TC 1/2 B9* + 1/2 ViT-TC; WT 1/2 B9* + 1/2 ViT-WT"
+  },
+  "threshold": 0.5,
+  "metric": "DiceMetric(include_background=True, reduction='mean_batch'); empty references ignored",
+  "aggregation": "mean \u00b1 sample std (ddof 1) across seeds 3, 4, 5",
+  "selection_from_test": false,
+  "checkpoints_sha256": {
+    "B9star": {
+      "checkpoint": "$HOME/b16_champion/results/proposed_method/b9_hpo/b9_hpo_final/best.pth",
+      "checkpoint_sha256": "c9b6c3c63e878e730c3fd2df7776739120a85427e753f3bb25d293da9566b253",
+      "summary_sha256": "82c89b06419734addc90d0e64c39db2da48be875a597fb064a94aa24edd709f1"
+    },
+    "B14": {
+      "checkpoint": "$HOME/b16_champion/checkpoints/proposed_method/b14_et_specialist/run_001/best_et.pth",
+      "checkpoint_sha256": "8d336722215c9adba5acc2502f08178744d2477f53b9a7841a18f944754c00d0",
+      "summary_sha256": "8f48479ff56d84bcc008d4d09e05c3e7da4c5785014d9c5c666353439ebfe267",
+      "final_report_sha256": "bf547e5f2105e77d1a617062e1e851722349e486576af91e4a391b4443d73457",
+      "best_epoch": 20
+    },
+    "seed3 base": "79cfa77843f78f3210c5093ee7684a91c0857d3e8e616c6380ee6a539dd9324e",
+    "seed4 base": "4f4d9ac816b3d3a39ece308a49a4bbb401b2dfef759652b0a44c8edd92a8eeed",
+    "seed4 ET": "41a72140c2df5801ef87dff7b4f6138316ff85ead45e34c9cd89c3f6db251d40",
+    "seed4 TC": "de98438851f12d03b64aad662cddcd6bad7ab0070dfe65a774ffab0b22e05fec",
+    "seed4 WT": "1e44d76b356c7d646f05fd431f3adc89f0ee9f47bbd06217ce2556c31c060137",
+    "seed5 base": "7bf6e5784987cd1fda799fa876d5e50d7cf8b55287c81c0248c21096e983c294",
+    "seed5 ET": "6a4c1045a5556d53348a55fbea869800ec59e52b67947587fc807ae144ad13cf",
+    "seed5 TC": "8300556729e3a4cafa0951d7b1522136f189549a76e85e864d31bfd0fe084f04",
+    "seed5 WT": "6fa91cd417fb4035a0d82126dfb3be10e83eaf0031cbbb5d0c3fe9ffcaff5adc"
+  },
+  "runs": {
+    "3": {
+      "base": "b21_vit_base_nomae/run_001",
+      "ET": "b21_vit_spec_et_nomae/run_001",
+      "TC": "b21_vit_spec_tc_nomae/run_001",
+      "WT": "b21_vit_spec_wt_nomae/run_001"
+    },
+    "4": {
+      "base": "b23_vit_base_nomae_seed4/run_001",
+      "ET": "b23_vit_spec_et_nomae_seed4/run_001",
+      "TC": "b23_vit_spec_tc_nomae_seed4/run_001",
+      "WT": "b23_vit_spec_wt_nomae_seed4/run_001"
+    },
+    "5": {
+      "base": "b23_vit_base_nomae_seed5/run_001",
+      "ET": "b23_vit_spec_et_nomae_seed5/run_001",
+      "TC": "b23_vit_spec_tc_nomae_seed5/run_001",
+      "WT": "b23_vit_spec_wt_nomae_seed5/run_001"
+    }
+  },
+  "script_sha256": "3c0c3cc19ae3a82458ae7c7d6fe42213e3ec963e4a082ddf0a348a8996d04594",
+  "split_sha256": "3f4d71aacaf97b68a4d75bfde213ccd283e1e5c7f59d5d6fd5128dec4f29acb0",
+  "test_scans": 255,
+  "test_volumes_cached_to_disk": false
+}

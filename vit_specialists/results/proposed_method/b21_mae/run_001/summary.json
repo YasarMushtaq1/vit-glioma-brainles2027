@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "epochs_completed": 400,
+  "epochs_planned": 400,
+  "train_hours": 12.281694130566384,
+  "gpu_hours": 12.281694130566384,
+  "final_loss": 0.373407,
+  "first_epoch_loss": 0.695625,
+  "encoder": "$HOME/vit_specialists/checkpoints/proposed_method/b21_mae/run_001/encoder_final.pth",
+  "test_scans_accessed": 0
+}

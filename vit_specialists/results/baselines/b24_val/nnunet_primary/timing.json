@@ -1,0 +1,8 @@
+{
+  "checkpoint": "checkpoint_best.pth",
+  "mirroring": true,
+  "scans": 204,
+  "s_per_scan_excl_first2": 0.4676787667867577,
+  "peak_gpu_mem_gib": 1.146467685699463,
+  "params": 31198991
+}

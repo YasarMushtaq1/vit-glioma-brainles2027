@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-03T11:54:31Z",
+  "files": {
+    "results/baselines/b24_addendum_05_space_guard.md": "93b4c0040d7c31fef0c352f1e38fe3a1bcb87c0282a62611ea2c301229309bcd",
+    "results/baselines/b24_cache_manifest.json": "ea5c338bd07099264ea06eca5dfc0d329889a5fb02221b618307b4b3509c7075",
+    "baselines/b24_cache_manifest.py": "e1761d9d134f3ecf52505a1a74f3d8cc93cbe99b9cdc23635e513c157f740777",
+    "baselines/b24_quota_guard.sh": "46b8e509693abc2158f6edc91ab8ad1d18d63fc63e4725d2d33ed4f6bd32255e",
+    "baselines/nnunet/b24_check_checkpoints.py": "312b7b3277117d1226c97fcdcfcc3db78c97a3871dd58fde86749aeebb38a04e",
+    "slurm/b24_nnunet_train.sbatch": "e009b519f74e4e5aa15da5673c519a1d369f5dd34cb74e2bfe5618da3bbde4d3",
+    "slurm/b24_segmamba_stage0.sbatch": "03e3662ccbe4406ef01a174796664e402aa90f800fdb185a2346bdc0fc39dfa3"
+  },
+  "predeclaration_sha256_unchanged": "f2e29d1897f1e909fa091e8ef3d438c14a590dfd7bb2abe95e8997e2c4e81881"
+}

@@ -1,0 +1,8 @@
+{
+  "scans": 204,
+  "mirror": true,
+  "checkpoint": "$HOME/vit_specialists/baselines/segmamba/runs/run_001/model/best_model_0.9357.pt",
+  "s_per_scan_excl_first2": 4.090180331019,
+  "peak_gpu_mem_gib": 3.6622138023376465,
+  "params": 67416196
+}

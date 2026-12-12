@@ -1,0 +1,14 @@
+{
+ "created_utc": "2026-12-04T09:42:09Z",
+ "files": {
+  "results/b26_official_validation/addendum_01_pipeline.md": "06597a86b0f2dabfe402f76a1a4f7851068d4050b3c8efd24c27cbd54a418028",
+  "b26/b26_prepare.py": "784e8a097a6fe5d34be0aef7e1be674a892fd7db604e5192df443cb3dab03283",
+  "b26/b26_nnunet_official.py": "555bd06b0210b93c41faac1c02f640dbff0586095de25700d9766604aa9872a6",
+  "b26/b26_predict_ours.py": "c6c77f2cb2e86686609d595fc7a6643011f82b73b0fff1d249d578b735568f91",
+  "b26/b26_export.py": "a6057fd93ead4243aac19687cb0b400f1a35a37ff5f342bdb04d2bc1b3363b25",
+  "slurm/b26_pipeline.sbatch": "f1e282714ec1de256eddceba1a56b6eaa938f7496cc6fa56589b8bcd00ab75c6",
+  "results/b26_official_validation/predeclaration.md": "1160048fad51fa9f5e7ebf34c766786739ebf3d3de9700a0bdc998b8410ff261"
+ },
+ "before_any_official_scan_is_read": true,
+ "note": "rewritten after the SimpleITK->nibabel format-check correction; no B26 step had run"
+}

@@ -1,0 +1,29 @@
+--- a/modules/training.py
++++ b/modules/training.py
+@@ -197,7 +197,7 @@
+ 
+ 		# start training
+ 		for i in range(len(ministeps_train) - 1):
+-			train_ds = CacheDataset(train_data[ministeps_train[i]:ministeps_train[i+1]], transform=train_transform, cache_rate=1.0, num_workers=None, progress=False)
++			train_ds = CacheDataset(train_data[ministeps_train[i]:ministeps_train[i+1]], transform=train_transform, cache_rate=1.0, num_workers=1, progress=False)
+ 			train_loader = DataLoader(train_ds, batch_size=1, shuffle=True, num_workers=num_workers)
+ 			for batch_data in train_loader:
+ 				step_start = time.time()
+@@ -227,7 +227,7 @@
+ 			model.eval()
+ 			with torch.no_grad():
+ 				for i in range(len(ministeps_eval) - 1):
+-					eval_ds = CacheDataset(eval_data[ministeps_eval[i]:ministeps_eval[i+1]], transform=eval_transform, cache_rate=1.0, num_workers=None, progress=False)
++					eval_ds = CacheDataset(eval_data[ministeps_eval[i]:ministeps_eval[i+1]], transform=eval_transform, cache_rate=1.0, num_workers=1, progress=False)
+ 					eval_loader = DataLoader(eval_ds, batch_size=1, shuffle=True, num_workers=num_workers)
+ 					for val_data in eval_loader:
+ 						step_eval += 1
+@@ -370,7 +370,7 @@
+ 		# making inference
+ 		with torch.no_grad():
+ 			for i in range(len(ministeps_test) - 1):
+-				test_ds = CacheDataset(data[ministeps_test[i]:ministeps_test[i+1]], transform=test_transform, cache_rate=1.0, num_workers=None, progress=False)
++				test_ds = CacheDataset(data[ministeps_test[i]:ministeps_test[i+1]], transform=test_transform, cache_rate=1.0, num_workers=1, progress=False)
+ 				test_loader = DataLoader(test_ds, batch_size=1, shuffle=False, num_workers=num_workers)
+ 				for val_data in test_loader:
+ 					val_inputs = val_data['image'].to(device)

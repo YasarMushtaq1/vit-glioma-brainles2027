@@ -1,0 +1,8 @@
+{
+  "written_utc": "2026-12-06T15:17:34Z",
+  "note": "Hashed before any R8/R9 result (ResEnc L training still running).",
+  "sha256": {
+    "results/b25_b1/addendum_04_negative_result_and_r8_r9.md": "de17cac9c1c069522c13187a488d4c1db114ae7cd9d46376e3df1fcb72512ab3",
+    "results/b25_b1/code_hashes_val_run2.sha256": "09af554f7e2e50d83f1170d125abf0d61cf1f47d68a58b7c005696794112d03e"
+  }
+}

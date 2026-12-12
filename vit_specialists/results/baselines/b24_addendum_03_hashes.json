@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-03T09:01:49Z",
+  "files": {
+    "results/baselines/b24_addendum_03_restart.md": "c04e10f4a01225be914bcedbc5fb48e1be6af80741483b94f8e36c152d2f3b5a",
+    "slurm/b24_segmamba_stage0.sbatch": "b1c29a65edd5c06e662602bb44df49275d634bbd8ff47d620b04a528c2063860",
+    "slurm/b24_nnunet_train.sbatch": "7a50f50a5dd976783b9c0e49abd2dd3d99eb715bfb8fb405219ad60b1da48d20"
+  },
+  "predeclaration_sha256_unchanged": "f2e29d1897f1e909fa091e8ef3d438c14a590dfd7bb2abe95e8997e2c4e81881"
+}

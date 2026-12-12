@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-12-02T20:10:47.638711Z",
+  "note": "Hashed after the owner approved the pre-declaration (primary mirrored baseline in fusion rows; Holm within families), before any full baseline training. Stage 0 smoke jobs only had run.",
+  "files_sha256": {
+    "results/baselines/b24_predeclaration.md": "f2e29d1897f1e909fa091e8ef3d438c14a590dfd7bb2abe95e8997e2c4e81881",
+    "results/baselines/b24_split_check.json": "0c5cc1b051ad1d042b647a555b622cb0e16bb75e52a4afbc78a541c17fffdfb5",
+    "baselines/b24_lesionwise.py": "87580a2ba6445155d5d57a7d94c24ebce80eb71f566efa89308ab423732dc8da",
+    "baselines/b24_metrics.py": "6e8db450bdae79b0bc79924ba13e5b1f224acc7d9a1e39486b24a33f4f2df696",
+    "baselines/b24_smoke_score.py": "2849a4c43413c31dc4582a2edf0bee64365ae5e011b44d30750156695f65139c",
+    "baselines/b24_splits.py": "644ea24eacb7b1bb08d277f4afc760c3b115bf6e4ad3dba7638e56e8c70c0e9d",
+    "baselines/envs/setup_bratsmetrics_env.sh": "c03f8fc9234995a276b5dcbdd106c1466b1a11dda3d33d055f73624d4729bcf9",
+    "baselines/envs/setup_segmamba_env.sh": "800fc0eb94fdf98d5f45ebc6ee4ce377d859c0a4512ca17ebf03b46919a9d0f8",
+    "baselines/logs/nnpred_smoke.sh": "a34149bac70cc9a7ed677f5e4c7e983f647e891c70c5ff4ffd7b8b76fcddae6e",
+    "baselines/nnunet/b24_nnunet_convert.py": "dd2feda8c43166a08f73175748fb45079ba3d6e64138008cc7a18391656f52a5",
+    "baselines/nnunet/b24_nnunet_splits.py": "0e5b603500b65a312e0a6c6c1476db682ab3fbaeb6bb5e759f3225dd69256268",
+    "baselines/nnunet/b24_nnunet_train.py": "fa64973eb9723159b6e587ab68de8be80f05ce694101c82a649198bc274b97d5",
+    "baselines/nnunet/nnunet_env.sh": "bb25383d0ca23cfd953415473cae9b5eeddadff4fb775fd38138a3af3b226453",
+    "baselines/segmamba/b24_segmamba_predict.py": "4b9fe54717953756fdbefd8d80a2019a9f6d8771d432c93df84e23557c70cdc5",
+    "baselines/segmamba/b24_segmamba_prepare.py": "3c8904983c544b60160a646cdf2e8c3bfeb5680176e1a30c7df1f0b09e3e9500",
+    "baselines/segmamba/b24_segmamba_train.py": "536e07d31d5b660850703a2f91349582c118e0ce182b7d23f0329975d31dd54b",
+    "baselines/segmamba/segmamba_env.sh": "171141dafaa8d45aff572844e9c27346720d2b6b94b97918ea71da20cca0145f",
+    "baselines/splits/train_ids.txt": "154c1cb8a0d0b8a6f272c96b1df5803fd8ad9a0aa33c9d25748b36b0d1d56fec",
+    "baselines/splits/trainval_records.json": "39cbbddb5326d42620f5bb0318ad1cf4c068cfa65b1b218c4c4708257adce18a",
+    "baselines/splits/val_ids.txt": "da4067388c005ea68bdb3de1c30cc55f171761f7a02f1503fc7828010bf76af2",
+    "slurm/b24_nnunet_stage0.sbatch": "18d54857b79db00925e7cdb21cdfc0a76df22c92a90becee3b7760799ceb00bd",
+    "slurm/b24_segmamba_stage0.sbatch": "14aa2fd2b36fba4c5640466b5085ec9c0447a988420982f81e046910dc91ebe8"
+  },
+  "external_code": {
+    "SegMamba": {
+      "commit": "cff35970e0c542ad940b5701267f1ac888298b06",
+      "tracked_files_modified": "none"
+    },
+    "BraTS-2023-Metrics": {
+      "commit": "43c905242b2eecf421d4ab2da7af8ece9777d322",
+      "tracked_files_modified": "none"
+    }
+  },
+  "full_training_started": false
+}

@@ -1,0 +1,28 @@
+{
+  "submission": "02_tier_b_seed3",
+  "file": "B26_02_tier_b_seed3.zip",
+  "sha256": "68fcd347b40d55cf72809332d3d02a6faedcc3d3541c436c0fe225eff2d65d28",
+  "queue": "BraTS 2023: Segmentation - Adult Glioma (Task 1)",
+  "synapse_submission_id": "9785568",
+  "submitted_by": "user, manually",
+  "status_history": [
+    {
+      "status": "SCORED (leaderboard row present)",
+      "seen_utc": "2026-12-12T18:17:26Z",
+      "source": "dashboard rows pasted by user (ID, file, date, 3 Dice, 3 HD95)"
+    }
+  ],
+  "scores": {
+    "cases_evaluated": 219,
+    "LesionWise_Dice_ET": 0.712,
+    "LesionWise_Dice_TC": 0.785,
+    "LesionWise_Dice_WT": 0.744,
+    "LesionWise_Hausdorff95_ET": 74.2,
+    "LesionWise_Hausdorff95_TC": 42.6,
+    "LesionWise_Hausdorff95_WT": 74.9,
+    "note": "copied exactly as displayed on the Synapse dashboard (3 decimals for Dice, 1 for HD95 in this view); cases_evaluated = rows of the organiser's per-case file (per_case.csv), whose means reproduce every displayed value",
+    "per_case_file": "results/b26_official_validation/scores/02_tier_b_seed3/per_case.csv"
+  },
+  "dashboard_date_as_displayed": "Dec 6, 9:07 PM 2026 (browser local time, probably UTC+5)",
+  "participant": "individual account (as shown on dashboard)"
+}

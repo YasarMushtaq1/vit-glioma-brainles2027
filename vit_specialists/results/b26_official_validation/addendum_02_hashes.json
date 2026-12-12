@@ -1,0 +1,8 @@
+{
+ "created_utc": "2026-12-04T09:51:31Z",
+ "files": {
+  "results/b26_official_validation/addendum_02_zip_deletion.md": "4d34d9df30ae0ed43f84372f602af95dac00b08aae781242c20f68e239820225",
+  "b26/b26_zip_cleanup.sh": "ba6e0b78b94db47cdcf7336fb1b988da251c4008611f135c90ad13e123f9d11c"
+ },
+ "written_before_deletion": true
+}

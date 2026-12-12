@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-03T13:35:35Z",
+  "files": {
+    "results/baselines/b24_addendum_06_segmamba_training.md": "bc2a11193c90863d2a746c3564c2ab3fba986e5de0479ff2c0915ed22995bb84",
+    "slurm/b24_segmamba_train.sbatch": "6750a1877d97be5b23c69ccba917c6fc194592bc3c553f2af8fe32c80c3b1e34",
+    "baselines/segmamba/b24_segmamba_train.py": "536e07d31d5b660850703a2f91349582c118e0ce182b7d23f0329975d31dd54b",
+    "baselines/segmamba/segmamba_env.sh": "171141dafaa8d45aff572844e9c27346720d2b6b94b97918ea71da20cca0145f",
+    "baselines/b24_quota_guard.sh": "46b8e509693abc2158f6edc91ab8ad1d18d63fc63e4725d2d33ed4f6bd32255e"
+  },
+  "train_script_unchanged_vs_predeclaration": true,
+  "env_script_unchanged_vs_predeclaration": true,
+  "predeclaration_sha256_unchanged": "f2e29d1897f1e909fa091e8ef3d438c14a590dfd7bb2abe95e8997e2c4e81881"
+}

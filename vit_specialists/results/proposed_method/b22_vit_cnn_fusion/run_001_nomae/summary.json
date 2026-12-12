@@ -1,0 +1,447 @@
+{
+  "status": "completed",
+  "selection_status": "selected",
+  "base": "nomae",
+  "base_selection": {
+    "status": "decided",
+    "selected": "nomae",
+    "base_mean_dice": {
+      "mae": 0.9148382743199667,
+      "nomae": 0.9152496655782064
+    },
+    "rule": "Specialists (and therefore B22) use the stage-2 base with the higher validation mean Dice (ET, TC, WT); a tie goes to the MAE base. Decided only once both bases have finished."
+  },
+  "table": {
+    "B9*": {
+      "ET": 0.8954969048500061,
+      "TC": 0.9215648174285889,
+      "WT": 0.9217750430107117,
+      "Mean": 0.9129455884297689
+    },
+    "B14": {
+      "ET": 0.8967090249061584,
+      "TC": 0.9215648174285889,
+      "WT": 0.9217750430107117,
+      "Mean": 0.9133496284484863
+    },
+    "B16 (champion)": {
+      "ET": 0.8993051648139954,
+      "TC": 0.9215648174285889,
+      "WT": 0.9217750430107117,
+      "Mean": 0.9142150084177653
+    },
+    "ViT specialists (alone)": {
+      "ET": 0.8969789147377014,
+      "TC": 0.9289667010307312,
+      "WT": 0.9265894889831543,
+      "Mean": 0.9175117015838623
+    },
+    "B22 (primary)": {
+      "ET": 0.9017238616943359,
+      "TC": 0.9288938641548157,
+      "WT": 0.9301499724388123,
+      "Mean": 0.9202558994293213
+    },
+    "Secondary: B9* + ViT-ET (1/2 each)": {
+      "ET": 0.9014223217964172,
+      "TC": 0.9288938641548157,
+      "WT": 0.9301499724388123,
+      "Mean": 0.920155386130015
+    },
+    "Secondary: B16 + ViT-ET (1/2 each)": {
+      "ET": 0.9013956189155579,
+      "TC": 0.9288938641548157,
+      "WT": 0.9301499724388123,
+      "Mean": 0.9201464851697286
+    }
+  },
+  "adoption_rule": {
+    "ET": 0.8993,
+    "TC": 0.9216,
+    "WT": 0.9218
+  },
+  "rule_checks": {
+    "ET": true,
+    "TC": true,
+    "WT": true
+  },
+  "rule_met": true,
+  "adopted": true,
+  "et_diagnostics": {
+    "B9*": {
+      "ET": 0.8954969048500061,
+      "precision": 0.9154939497668653,
+      "recall": 0.9181970343023979,
+      "TP": 4289340,
+      "FP": 395934,
+      "FN": 382141,
+      "small_ET": 0.842632031785887,
+      "medium_ET": 0.9077330203948256,
+      "large_ET": 0.9244708189528807,
+      "SurfaceDice2mm": 0.937531000112786,
+      "HD95": 3.2336916186701714,
+      "HD95_nonfinite_cases": 5,
+      "validation_scans": 204,
+      "test_scans_accessed": 0
+    },
+    "B14": {
+      "ET": 0.8967090249061584,
+      "precision": 0.9120283623586762,
+      "recall": 0.9251468645596547,
+      "TP": 4321806,
+      "FP": 416869,
+      "FN": 349675,
+      "small_ET": 0.8409687659116233,
+      "medium_ET": 0.9117157819764288,
+      "large_ET": 0.9258553338477188,
+      "SurfaceDice2mm": 0.9379522245304257,
+      "HD95": 2.979135080198547,
+      "HD95_nonfinite_cases": 5,
+      "validation_scans": 204,
+      "test_scans_accessed": 0
+    },
+    "B16 (champion)": {
+      "ET": 0.8993051648139954,
+      "precision": 0.9163767065734231,
+      "recall": 0.9228308966685298,
+      "TP": 4310987,
+      "FP": 393396,
+      "FN": 360494,
+      "small_ET": 0.8487420662049051,
+      "medium_ET": 0.9113066878791466,
+      "large_ET": 0.9268187720132297,
+      "SurfaceDice2mm": 0.9393876267998826,
+      "HD95": 2.9749208041770974,
+      "HD95_nonfinite_cases": 5,
+      "validation_scans": 204,
+      "test_scans_accessed": 0
+    },
+    "ViT-ET specialist": {
+      "ET": 0.8969789147377014,
+      "precision": 0.9099766071403611,
+      "recall": 0.9337145971480992,
+      "TP": 4361830,
+      "FP": 431513,
+      "FN": 309651,
+      "small_ET": 0.8360353242467311,
+      "medium_ET": 0.9099445975780441,
+      "large_ET": 0.931140811005316,
+      "SurfaceDice2mm": 0.9373755024052134,
+      "HD95": 3.7891094139472923,
+      "HD95_nonfinite_cases": 5,
+      "validation_scans": 204,
+      "test_scans_accessed": 0
+    },
+    "B22 (primary)": {
+      "ET": 0.9017238616943359,
+      "precision": 0.9181022163602914,
+      "recall": 0.9283276545489535,
+      "TP": 4336665,
+      "FP": 386845,
+      "FN": 334816,
+      "small_ET": 0.8493702939277552,
+      "medium_ET": 0.9135434417052346,
+      "large_ET": 0.930616308141641,
+      "SurfaceDice2mm": 0.9392433125598758,
+      "HD95": 2.9179322198407736,
+      "HD95_nonfinite_cases": 5,
+      "validation_scans": 204,
+      "test_scans_accessed": 0
+    },
+    "Secondary: B9* + ViT-ET (1/2 each)": {
+      "ET": 0.9014223217964172,
+      "precision": 0.9179902075964158,
+      "recall": 0.9283244435758168,
+      "TP": 4336650,
+      "FP": 387420,
+      "FN": 334831,
+      "small_ET": 0.8491041836388096,
+      "medium_ET": 0.9119674863219706,
+      "large_ET": 0.9311393629680189,
+      "SurfaceDice2mm": 0.9378166937214487,
+      "HD95": 3.106867611108713,
+      "HD95_nonfinite_cases": 5,
+      "validation_scans": 204,
+      "test_scans_accessed": 0
+    },
+    "Secondary: B16 + ViT-ET (1/2 each)": {
+      "ET": 0.9013956189155579,
+      "precision": 0.9172452138243616,
+      "recall": 0.9305359478075582,
+      "TP": 4346981,
+      "FP": 392189,
+      "FN": 324500,
+      "small_ET": 0.8466397590574729,
+      "medium_ET": 0.9136396022674163,
+      "large_ET": 0.9316923867957262,
+      "SurfaceDice2mm": 0.9368657167343533,
+      "HD95": 3.095350829037753,
+      "HD95_nonfinite_cases": 6,
+      "validation_scans": 204,
+      "test_scans_accessed": 0
+    }
+  },
+  "tc_wt_diagnostics": {
+    "TC": {
+      "B9*": {
+        "ET": 0.9215648174285889,
+        "precision": 0.938967006096461,
+        "recall": 0.9273652173924537,
+        "TP": 7016461,
+        "FP": 456071,
+        "FN": 549556,
+        "small_ET": 0.8682642677807966,
+        "medium_ET": 0.9416098968534964,
+        "large_ET": 0.9524355218569269,
+        "SurfaceDice2mm": 0.9106624067633176,
+        "HD95": 4.206732528719736,
+        "HD95_nonfinite_cases": 3,
+        "validation_scans": 204,
+        "test_scans_accessed": 0
+      },
+      "ViT-TC specialist": {
+        "ET": 0.9289667010307312,
+        "precision": 0.9441479741274843,
+        "recall": 0.9262641096365498,
+        "TP": 7008130,
+        "FP": 414573,
+        "FN": 557887,
+        "small_ET": 0.8769555124191354,
+        "medium_ET": 0.948286019404102,
+        "large_ET": 0.9572109616515763,
+        "SurfaceDice2mm": 0.9181548458542309,
+        "HD95": 6.4379829607199675,
+        "HD95_nonfinite_cases": 3,
+        "validation_scans": 204,
+        "test_scans_accessed": 0
+      },
+      "B22 (primary)": {
+        "ET": 0.9288938641548157,
+        "precision": 0.950009706314651,
+        "recall": 0.9281715861859682,
+        "TP": 7022562,
+        "FP": 369533,
+        "FN": 543455,
+        "small_ET": 0.8752988960778842,
+        "medium_ET": 0.9508637329994334,
+        "large_ET": 0.9576596459988054,
+        "SurfaceDice2mm": 0.9202171037083163,
+        "HD95": 3.7134779383294023,
+        "HD95_nonfinite_cases": 3,
+        "validation_scans": 204,
+        "test_scans_accessed": 0
+      }
+    },
+    "WT": {
+      "B9*": {
+        "ET": 0.9217750430107117,
+        "precision": 0.9468766802254335,
+        "recall": 0.9210248022951266,
+        "TP": 19334755,
+        "FP": 1084752,
+        "FN": 1657899,
+        "small_ET": 0.8911708009038574,
+        "medium_ET": 0.92413650385817,
+        "large_ET": 0.945747865753935,
+        "SurfaceDice2mm": 0.904130652985152,
+        "HD95": 6.969141755033942,
+        "HD95_nonfinite_cases": 0,
+        "validation_scans": 204,
+        "test_scans_accessed": 0
+      },
+      "ViT-WT specialist": {
+        "ET": 0.9265894889831543,
+        "precision": 0.9335912927502608,
+        "recall": 0.9375818798328215,
+        "TP": 19682332,
+        "FP": 1400054,
+        "FN": 1310322,
+        "small_ET": 0.900697651802605,
+        "medium_ET": 0.9241017500454987,
+        "large_ET": 0.9486087247071218,
+        "SurfaceDice2mm": 0.9110590961633944,
+        "HD95": 7.1216244446296315,
+        "HD95_nonfinite_cases": 0,
+        "validation_scans": 204,
+        "test_scans_accessed": 0
+      },
+      "B22 (primary)": {
+        "ET": 0.9301499724388123,
+        "precision": 0.9464999611505168,
+        "recall": 0.9330911184455286,
+        "TP": 19588059,
+        "FP": 1107197,
+        "FN": 1404595,
+        "small_ET": 0.9041169353905177,
+        "medium_ET": 0.9296466500794247,
+        "large_ET": 0.9516459683971247,
+        "SurfaceDice2mm": 0.9160468829613105,
+        "HD95": 5.990544060866038,
+        "HD95_nonfinite_cases": 0,
+        "validation_scans": 204,
+        "test_scans_accessed": 0
+      }
+    }
+  },
+  "diagnostics": {
+    "B22_vs_B16": {
+      "all": {
+        "wins": 173,
+        "ties": 4,
+        "losses": 26,
+        "cases": 203
+      },
+      "small_ET": {
+        "wins": 45,
+        "ties": 0,
+        "losses": 14,
+        "cases": 59
+      },
+      "hardest_quartile": {
+        "wins": 31,
+        "ties": 4,
+        "losses": 16,
+        "cases": 51
+      }
+    },
+    "hardest_quartile_cases": 51,
+    "hardest_quartile_ET": {
+      "B9*": 0.6965442246901734,
+      "B14": 0.7010809637088208,
+      "B16 (champion)": 0.7050178754888698,
+      "ViT-ET specialist": 0.691715140865551,
+      "B22 (primary)": 0.7037075424002108,
+      "Secondary: B9* + ViT-ET (1/2 each)": 0.7032742586028715,
+      "Secondary: B16 + ViT-ET (1/2 each)": 0.7017700182790062
+    },
+    "oracle_B16_or_B22": 0.9040660978322507,
+    "oracle_B9star_B14_ViT": 0.907755720485799,
+    "oracle_cases": 199,
+    "oracle_diagnostic_only": true,
+    "TC_B22_vs_B9star": {
+      "wins": 182,
+      "ties": 3,
+      "losses": 19,
+      "cases": 204
+    },
+    "WT_B22_vs_B9star": {
+      "wins": 174,
+      "ties": 0,
+      "losses": 30,
+      "cases": 204
+    }
+  },
+  "reproduction": {
+    "B9* ET": {
+      "recomputed": 0.8954969048500061,
+      "recorded": 0.895500123500824,
+      "abs_error": 3.2186508178710938e-06
+    },
+    "B9* TC": {
+      "recomputed": 0.9215648174285889,
+      "recorded": 0.9215636253356934,
+      "abs_error": 1.1920928955078125e-06
+    },
+    "B9* WT": {
+      "recomputed": 0.9217750430107117,
+      "recorded": 0.9217754602432251,
+      "abs_error": 4.172325134277344e-07
+    },
+    "B14 ET": {
+      "recomputed": 0.8967090249061584,
+      "recorded": 0.8967139720916748,
+      "abs_error": 4.947185516357422e-06
+    },
+    "B16 (champion) ET": {
+      "recomputed": 0.8993051648139954,
+      "recorded": 0.8992948532104492,
+      "abs_error": 1.0311603546142578e-05
+    },
+    "ViT-ET specialist ET": {
+      "recomputed": 0.8969789147377014,
+      "recorded": 0.8969789147377014,
+      "abs_error": 0.0
+    },
+    "ViT-TC specialist TC": {
+      "recomputed": 0.9289667010307312,
+      "recorded": 0.928966760635376,
+      "abs_error": 5.960464477539063e-08
+    },
+    "ViT-WT specialist WT": {
+      "recomputed": 0.9265894889831543,
+      "recorded": 0.9265894889831543,
+      "abs_error": 0.0
+    }
+  },
+  "per_scan_check": {
+    "tolerance": 0.002,
+    "scans_checked": 204,
+    "worst": {
+      "B9* ET": {
+        "abs_diff": 0.001272760213787416,
+        "case": "BraTS-GLI-01347-000"
+      },
+      "B14 ET": {
+        "abs_diff": 0.0010043600124571284,
+        "case": "BraTS-GLI-01149-000"
+      },
+      "B16 (champion) ET": {
+        "abs_diff": 0.001178918169209453,
+        "case": "BraTS-GLI-01347-000"
+      },
+      "B9* TC": {
+        "abs_diff": 0.0,
+        "case": null
+      },
+      "B9* WT": {
+        "abs_diff": 0.0,
+        "case": null
+      },
+      "ViT-ET specialist ET": {
+        "abs_diff": 0.0,
+        "case": null
+      },
+      "ViT-TC specialist TC": {
+        "abs_diff": 0.0,
+        "case": null
+      },
+      "ViT-WT specialist WT": {
+        "abs_diff": 0.0,
+        "case": null
+      }
+    }
+  },
+  "efficiency": {
+    "parameters": {
+      "B16": 10025977,
+      "B22": 94833148,
+      "members": {
+        "B9*": 5323784,
+        "B14": 4702193,
+        "ViT-ET": 28269057,
+        "ViT-TC": 28269057,
+        "ViT-WT": 28269057
+      }
+    },
+    "seconds_per_scan": {
+      "B16": 0.3706360755910138,
+      "ViT specialists": 0.9239231004387758,
+      "B22": 1.2945591760297896
+    },
+    "peak_inference_GiB": {
+      "B16": 9.362215042114258,
+      "B22": 9.362215042114258,
+      "resident_weights_all_members": 0.35675811767578125
+    },
+    "new_training_gpu_hours": {
+      "ViT base": 4.037997923228476,
+      "ViT-ET specialist": 1.0015067491266463,
+      "ViT-TC specialist": 1.039870258834627,
+      "ViT-WT specialist": 0.9877009449402491,
+      "total": 7.067075876129998
+    }
+  },
+  "cnn_hashes_unchanged": true,
+  "validation_scans": 204,
+  "test_scans_accessed": 0
+}

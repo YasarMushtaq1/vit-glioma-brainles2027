@@ -1,0 +1,11 @@
+{
+ "created_utc": "2026-12-12T10:19:17Z",
+ "files": {
+  "results/b26_official_validation/addendum_05_slot15_withdrawn.md": "2b560cc9b63e3b54718c23d2fc7e024703af3616d47e542b6e2b9dcfaf302934",
+  "results/b25_b1/addendum_04_negative_result_and_r8_r9.md": "de17cac9c1c069522c13187a488d4c1db114ae7cd9d46376e3df1fcb72512ab3",
+  "results/b26_official_validation/addendum_04_paper_table.md": "1a5c9587cff2cffc86a383b9d56bec4b660cde15b386714faa05fc7d05c71fb8",
+  "paper/scripts/make_numbers.py": "13faea7f8bebdf3cb04408acaa039b9cb2ccbd1ba6d42014f66870b7b17acdff",
+  "paper/sections/results.tex": "569610afae111f560af485ace3f1e7392dc7203859e6013466cbdf12a31d21e7",
+  "paper/tables/official_table.tex": "f8ba7c54ae0e1e19486dcf81302c6f2a51ecda9e05f88355d171d67e935217c3"
+ }
+}

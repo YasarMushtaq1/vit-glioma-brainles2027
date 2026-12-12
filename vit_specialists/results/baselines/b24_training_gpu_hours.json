@@ -1,0 +1,24 @@
+{
+ "definition": "python3 baselines/b24_training_gpu_hours.py   ->  results/baselines/b24_training_gpu_hours.json",
+ "nnunet_primary": {
+  "gpu_hours": 3.81594722222222,
+  "epochs": 1000,
+  "epoch_times_logged": 1044,
+  "repeated_epochs_excluded": 44,
+  "sources": {
+   "baselines/nnunet/nnUNet_results/Dataset240_BraTS23GLI_oursplit/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/training_log_2026_12_3_01_14_02.txt": "14a45ee3fd19254ce2acb64fa3eda09c841dfb8cb668d71bf26be7160840d509",
+   "baselines/nnunet/nnUNet_results/Dataset240_BraTS23GLI_oursplit/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/training_log_2026_12_3_10_54_15.txt": "5338c5a4d951cfb80e93f833d27e8c86f64cc861dbad8f1155e45b508bd87562",
+   "baselines/nnunet/nnUNet_results/Dataset240_BraTS23GLI_oursplit/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/training_log_2026_12_3_14_02_04.txt": "561edd4c3e20c938f547a58cc6aaac71d40968e770bc2ef999114d4e56ccdf5b",
+   "baselines/nnunet/nnUNet_results/Dataset240_BraTS23GLI_oursplit/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_0/training_log_2026_12_3_14_09_35.txt": "b1b726a19be56c97c20e2139dcffd12d5870df1850463b293eff4898198e0a65"
+  }
+ },
+ "segmamba_primary": {
+  "gpu_hours": 26.851150064402155,
+  "epochs": 1000,
+  "epoch_times_logged": 1000,
+  "repeated_epochs_excluded": 0,
+  "sources": {
+   "baselines/segmamba/runs/run_001/epoch_times.jsonl": "9178330d55310eb215d54cb5f3f51448a3a4208512dbb3e00e30848b0a1335ae"
+  }
+ }
+}

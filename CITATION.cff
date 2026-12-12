@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Does an Independent 3D ViT Help? Architecture Diversity, Specialisation and Pretraining for Glioma Segmentation, Checked Against nnU-Net"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/YasarMushtaq1/vit-glioma-brainles2027"
+authors:
+  - family-names: "Mushtaq"
+    given-names: "Sayed Yasar Ahmad"
+    affiliation: "School of Computing and Artificial Intelligence, Nazarbayev University, Astana, Kazakhstan"
+preferred-citation:
+  type: conference-paper
+  title: "Does an Independent 3D ViT Help? Architecture Diversity, Specialisation and Pretraining for Glioma Segmentation, Checked Against nnU-Net"
+  conference:
+    name: "BrainLes 2027"
+  authors:
+    - family-names: "Mushtaq"
+      given-names: "Sayed Yasar Ahmad"
+      affiliation: "School of Computing and Artificial Intelligence, Nazarbayev University, Astana, Kazakhstan"

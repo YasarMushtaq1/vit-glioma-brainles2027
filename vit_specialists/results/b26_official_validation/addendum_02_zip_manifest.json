@@ -1,0 +1,12 @@
+{
+ "approval": "owner, 2026-12-04: delete the official validation zip after B26 extraction (MD5 recorded)",
+ "file": "ASNR-MICCAI-BraTS2023-GLI-Challenge-ValidationData.zip",
+ "synapse_id": "syn51514110",
+ "bytes": 2363186157,
+ "md5": "196a1f0a121b61c5bfccfd2787053282",
+ "download_md5_matched_synapse": true,
+ "extracted_cases": 219,
+ "cached_cases": 219,
+ "deleted_utc": "2026-12-04T14:11:35Z",
+ "re_download": "synapse get syn51514110"
+}
